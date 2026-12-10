@@ -1,0 +1,48 @@
+{"timestamp":"00:00:00.590","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:00.970","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:01.153","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:01.157","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:04.913","source":"Server","level":"WARN","message":"⚠ Your version of Next.js is affected by a known security vulnerability. This command is continuing after the upgrade reminder.\nReference: https://registry.npmjs.org/-/npm/v1/security/advisories/bulk"}
+{"timestamp":"00:03:30.035","source":"Server","level":"LOG","message":"✓ Compiled in 33ms"}
+{"timestamp":"00:05:05.657","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"00:05:19.666","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"00:28:18.882","source":"Server","level":"LOG","message":"✓ Compiled in 62ms"}
+{"timestamp":"00:31:41.393","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:33:31.761","source":"Server","level":"LOG","message":"✓ Compiled in 12ms"}
+{"timestamp":"00:34:23.342","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:34:29.091","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:34:43.436","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:35:26.914","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"23:54:27.359","source":"Server","level":"LOG","message":"✓ Compiled in 29ms"}
+{"timestamp":"23:54:57.372","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"23:55:38.869","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"23:56:46.014","source":"Server","level":"LOG","message":"✓ Compiled in 25ms"}
+{"timestamp":"23:56:53.186","source":"Server","level":"LOG","message":"✓ Compiled in 24ms"}
+{"timestamp":"23:57:01.041","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"23:57:08.900","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"23:57:14.976","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"24:03:30.040","source":"Server","level":"LOG","message":"✓ Compiled in 13ms"}
+{"timestamp":"24:03:30.191","source":"Browser","level":"ERROR","message":"Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). "}
+{"timestamp":"24:03:30.192","source":"Server","level":"ERROR","message":"[browser] \"Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).\" \"\""}
+{"timestamp":"24:03:30.192","source":"Browser","level":"ERROR","message":"Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). "}
+{"timestamp":"24:03:30.192","source":"Server","level":"ERROR","message":"[browser] \"Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).\" \"\""}
+{"timestamp":"24:04:12.946","source":"Server","level":"LOG","message":"✓ Compiled in 284ms"}
+{"timestamp":"24:05:03.046","source":"Server","level":"LOG","message":"✓ Compiled in 14ms"}
+{"timestamp":"24:05:36.569","source":"Server","level":"LOG","message":"✓ Compiled in 7ms"}
+{"timestamp":"24:06:10.585","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"24:06:25.526","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:06:50.519","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"24:06:50.551","source":"Server","level":"WARN","message":"[browser] \"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\""}
+{"timestamp":"24:07:01.421","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:07:48.499","source":"Server","level":"LOG","message":"✓ Compiled in 4ms"}
+{"timestamp":"24:09:02.106","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:09:07.035","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:10:56.741","source":"Server","level":"LOG","message":"✓ Compiled in 14ms"}
+{"timestamp":"24:11:25.268","source":"Server","level":"LOG","message":"✓ Compiled in 15ms"}
+{"timestamp":"24:11:59.786","source":"Server","level":"LOG","message":"✓ Compiled in 5ms"}
+{"timestamp":"24:14:40.232","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:14:55.197","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:15:08.884","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:15:12.990","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:18:17.018","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"24:49:27.598","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\egor2\\\\OneDrive\\\\Документы\\\\ChatGPT\\\\siroti\\\\sdfg\\\\server\\\\app\\\\_global-error\")."}

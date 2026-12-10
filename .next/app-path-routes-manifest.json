@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/[accessKey]/page": "/admin/[accessKey]",
+  "/api/admin/consultations/[id]/route": "/api/admin/consultations/[id]",
+  "/api/admin/consultations/route": "/api/admin/consultations",
+  "/api/admin/session/route": "/api/admin/session",
+  "/api/consultations/route": "/api/consultations",
+  "/icon.svg/route": "/icon.svg",
+  "/page": "/"
+}

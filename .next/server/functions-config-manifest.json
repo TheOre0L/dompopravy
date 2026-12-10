@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/admin/consultations": {},
+    "/api/admin/consultations/[id]": {},
+    "/api/admin/session": {},
+    "/api/consultations": {}
+  }
+}

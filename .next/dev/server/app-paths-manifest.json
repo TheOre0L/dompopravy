@@ -1,0 +1,8 @@
+{
+  "/admin/[accessKey]/page": "app/admin/[accessKey]/page.js",
+  "/api/admin/consultations/[id]/route": "app/api/admin/consultations/[id]/route.js",
+  "/api/admin/consultations/route": "app/api/admin/consultations/route.js",
+  "/api/admin/session/route": "app/api/admin/session/route.js",
+  "/api/consultations/route": "app/api/consultations/route.js",
+  "/page": "app/page.js"
+}

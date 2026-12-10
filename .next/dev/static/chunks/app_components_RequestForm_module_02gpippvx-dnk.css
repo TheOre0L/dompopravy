@@ -1,0 +1,348 @@
+/* [project]/app/components/RequestForm.module.css [app-client] (css) */
+.RequestForm-module__QL3PHa__section {
+  color: #f8f7f1;
+  background: #1d3a31;
+  padding: 89px 0;
+}
+
+.RequestForm-module__QL3PHa__layout {
+  grid-template-columns: 1fr 430px;
+  align-items: center;
+  gap: 80px;
+  width: min(1100px, 100% - 72px);
+  margin: 0 auto;
+  display: grid;
+}
+
+.RequestForm-module__QL3PHa__copy {
+  padding: 10px 0;
+}
+
+.RequestForm-module__QL3PHa__eyebrow {
+  color: #b8c7b7;
+  letter-spacing: .14em;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 19px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+}
+
+.RequestForm-module__QL3PHa__eyebrow span {
+  background: #e6a55c;
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+}
+
+.RequestForm-module__QL3PHa__copy h2 {
+  color: #fff;
+  letter-spacing: -.055em;
+  margin: 0;
+  font-family: Manrope, Arial, sans-serif;
+  font-size: clamp(38px, 4.2vw, 53px);
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.RequestForm-module__QL3PHa__copy h2 em {
+  color: #bdcfb8;
+  font-style: normal;
+}
+
+.RequestForm-module__QL3PHa__description {
+  color: #c1cdc2;
+  max-width: 440px;
+  margin: 21px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.RequestForm-module__QL3PHa__freeBadge {
+  color: #f3e6d4;
+  background: #ffffff14;
+  border: 1px solid #e6a55c66;
+  border-radius: 6px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 11px 14px;
+  font-size: 15px;
+  display: inline-flex;
+}
+
+.RequestForm-module__QL3PHa__freeBadge span {
+  color: #1d3a31;
+  background: #e6a55c;
+  border-radius: 50%;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  display: grid;
+}
+
+.RequestForm-module__QL3PHa__form {
+  color: #1d352e;
+  background: #fbfaf6;
+  border-radius: 10px;
+  padding: 27px 29px 22px;
+  box-shadow: 0 22px 60px #081e1633;
+}
+
+.RequestForm-module__QL3PHa__formTitle {
+  letter-spacing: -.04em;
+  margin: 0 0 10px;
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.RequestForm-module__QL3PHa__form label {
+  margin: 16px 0 7px;
+  font-size: 14px;
+  font-weight: 700;
+  display: block;
+}
+
+.RequestForm-module__QL3PHa__form label span {
+  color: #829087;
+  font-weight: 500;
+}
+
+.RequestForm-module__QL3PHa__form input {
+  color: #1d352e;
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #d9e0d7;
+  border-radius: 6px;
+  outline: none;
+  padding: 0 13px;
+  font-size: 16px;
+}
+
+.RequestForm-module__QL3PHa__form input::placeholder {
+  color: #9aa59c;
+}
+
+.RequestForm-module__QL3PHa__form input:focus {
+  border-color: #77937f;
+  box-shadow: 0 0 0 3px #6d957926;
+}
+
+.RequestForm-module__QL3PHa__submit {
+  color: #fff;
+  cursor: pointer;
+  width: 100%;
+  min-height: 50px;
+  font: inherit;
+  background: #294c40;
+  border: 0;
+  border-radius: 6px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background .15s, opacity .15s;
+  display: flex;
+}
+
+.RequestForm-module__QL3PHa__submit span {
+  color: #e7ad6c;
+  font-size: 20px;
+}
+
+.RequestForm-module__QL3PHa__submit:hover:not(:disabled) {
+  background: #203f34;
+}
+
+.RequestForm-module__QL3PHa__submit:disabled {
+  cursor: not-allowed;
+  opacity: .62;
+}
+
+.RequestForm-module__QL3PHa__message {
+  color: #8a4c32;
+  background: #f8ebe1;
+  border: 1px solid #eed5c3;
+  border-radius: 5px;
+  margin: 12px 0 0;
+  padding: 10px 11px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.RequestForm-module__QL3PHa__consent {
+  color: #65746b;
+  cursor: pointer;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+  margin-top: 18px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  display: flex !important;
+}
+
+.RequestForm-module__QL3PHa__consent input {
+  accent-color: #557664;
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  min-height: 17px;
+  margin: 1px 0 0;
+}
+
+.RequestForm-module__QL3PHa__privacy {
+  color: #849087;
+  border-top: 1px solid #e8ebe5;
+  margin: 14px 0 0;
+  padding-top: 12px;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.RequestForm-module__QL3PHa__success {
+  text-align: center;
+  padding: 12px 0 5px;
+}
+
+.RequestForm-module__QL3PHa__success > span {
+  color: #294c40;
+  background: #e5eee1;
+  border-radius: 50%;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  margin: 0 auto 13px;
+  font-size: 20px;
+  font-weight: 800;
+  display: grid;
+}
+
+.RequestForm-module__QL3PHa__success h3 {
+  letter-spacing: -.04em;
+  margin: 0 0 8px;
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 22px;
+}
+
+.RequestForm-module__QL3PHa__success p {
+  color: #738078;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.RequestForm-module__QL3PHa__reset {
+  color: #557664;
+  cursor: pointer;
+  font: inherit;
+  text-underline-offset: 3px;
+  background: none;
+  border: 0;
+  margin-top: 17px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__form {
+  color: #e7eee8;
+  background: #1c2821;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__form label span {
+  color: #a4b0a7;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__form input {
+  color: #e7eee8;
+  background: #141c17;
+  border-color: #435247;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__form input:focus {
+  border-color: #86a68d;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__formTitle {
+  color: #e7eee8;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__consent {
+  color: #b2beb5;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__privacy {
+  color: #9eaaa1;
+  border-color: #35443a;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__success p {
+  color: #b2beb5;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__success > span {
+  color: #dce8dd;
+  background: #314a37;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__reset {
+  color: #a6c5ac;
+}
+
+html[data-theme="dark"] .RequestForm-module__QL3PHa__message {
+  color: #f1c2a8;
+  background: #3b2b23;
+  border-color: #604333;
+}
+
+@media (max-width: 820px) {
+  .RequestForm-module__QL3PHa__layout {
+    grid-template-columns: 1fr 380px;
+    gap: 36px;
+  }
+
+  .RequestForm-module__QL3PHa__form {
+    padding: 23px 21px 19px;
+  }
+}
+
+@media (max-width: 680px) {
+  .RequestForm-module__QL3PHa__section {
+    padding: 64px 0;
+  }
+
+  .RequestForm-module__QL3PHa__layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    width: calc(100% - 38px);
+  }
+
+  .RequestForm-module__QL3PHa__copy h2 {
+    font-size: 40px;
+  }
+
+  .RequestForm-module__QL3PHa__description {
+    margin-top: 15px;
+  }
+
+  .RequestForm-module__QL3PHa__freeBadge {
+    margin-top: 18px;
+  }
+
+  .RequestForm-module__QL3PHa__form {
+    padding: 21px 18px 18px;
+  }
+}
+
+/*# sourceMappingURL=app_components_RequestForm_module_02gpippvx-dnk.css.map*/

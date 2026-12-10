@@ -1,0 +1,16 @@
+{
+  "node": {
+    "008e0e728185f922fdadf9df8282bb4271872360fb": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "revealAdminPanel"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "1rSey69GJZB9u27lToPgt2MmyI8G18ooW/WpV+3vaqE="
+}

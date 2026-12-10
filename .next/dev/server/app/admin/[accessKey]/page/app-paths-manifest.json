@@ -1,0 +1,3 @@
+{
+  "/admin/[accessKey]/page": "app/admin/[accessKey]/page.js"
+}
