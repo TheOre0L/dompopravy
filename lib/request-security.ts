@@ -1,53 +1,33 @@
 import type { NextRequest } from "next/server";
 
-function firstHeaderValue(value: string | null) {
-  return value?.split(",", 1)[0]?.trim() || null;
-}
-
-function normalizeOrigin(value: string | null) {
-  if (!value) return null;
+function normalizedOrigin(value: string) {
   try {
-    return new URL(value).origin;
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") return null;
+    return url.origin;
   } catch {
     return null;
   }
 }
 
+/** Rejects cross-site form/API requests. PUBLIC_APP_ORIGIN may contain a comma-separated allowlist. */
 export function isSameOriginRequest(request: NextRequest) {
-  const origin = normalizeOrigin(request.headers.get("origin"));
-  if (!origin) return !request.headers.has("origin");
+  const requestOrigin = request.headers.get("origin");
+  if (!requestOrigin) return false;
 
-  const allowedOrigins = new Set([request.nextUrl.origin]);
-  for (const configuredOrigin of process.env.PUBLIC_APP_ORIGIN?.split(",") ?? []) {
-    const normalized = normalizeOrigin(configuredOrigin.trim());
-    if (normalized) allowedOrigins.add(normalized);
-  }
+  const normalizedRequestOrigin = normalizedOrigin(requestOrigin);
+  if (!normalizedRequestOrigin) return false;
 
-  const forwardedHost = firstHeaderValue(request.headers.get("x-forwarded-host"));
-  const requestHost = firstHeaderValue(request.headers.get("host"));
-  const forwardedPort = firstHeaderValue(request.headers.get("x-forwarded-port"));
-  const forwardedProtocol = firstHeaderValue(request.headers.get("x-forwarded-proto"))
-    ?.replace(/:$/, "")
-    .toLowerCase();
-  const requestProtocol = request.nextUrl.protocol.replace(/:$/, "").toLowerCase();
-  const protocol = forwardedProtocol || requestProtocol;
+  const configuredOrigins = process.env.PUBLIC_APP_ORIGIN
+    ?.split(",")
+    .map((origin) => normalizedOrigin(origin.trim()))
+    .filter((origin): origin is string => origin !== null);
 
-  if (protocol !== "http" && protocol !== "https") return allowedOrigins.has(origin);
+  const currentOrigin = normalizedOrigin(request.nextUrl.origin);
+  const allowedOrigins = new Set([
+    ...(configuredOrigins ?? []),
+    ...(currentOrigin ? [currentOrigin] : []),
+  ]);
 
-  for (const host of new Set([forwardedHost, requestHost])) {
-    if (!host) continue;
-    let forwardedOrigin: string | null = null;
-    try {
-      const url = new URL(`${protocol}://${host}`);
-      if (!url.port && forwardedPort && /^\d{1,5}$/u.test(forwardedPort)) {
-        url.port = forwardedPort;
-      }
-      forwardedOrigin = normalizeOrigin(url.origin);
-    } catch {
-      forwardedOrigin = null;
-    }
-    if (forwardedOrigin) allowedOrigins.add(forwardedOrigin);
-  }
-
-  return allowedOrigins.has(origin);
+  return allowedOrigins.has(normalizedRequestOrigin);
 }
