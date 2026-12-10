@@ -7,15 +7,11 @@ import {
   isAdminConfigured,
   isAdminSessionValid,
 } from "@/lib/admin-auth";
+import { isSameOriginRequest } from "@/lib/request-security";
 
 export const runtime = "nodejs";
 
 const loginAttempts = new Map<string, { count: number; resetAt: number }>();
-
-function originIsAllowed(request: NextRequest) {
-  const origin = request.headers.get("origin");
-  return !origin || origin === request.nextUrl.origin;
-}
 
 function isRateLimited(request: NextRequest) {
   const address = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim()
@@ -49,7 +45,7 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
-  if (!originIsAllowed(request)) {
+  if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: "Не удалось выполнить вход." }, { status: 403 });
   }
   if (!isAdminConfigured()) {

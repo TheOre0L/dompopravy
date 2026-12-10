@@ -1,15 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminConfigured } from "@/lib/admin-auth";
 import { createConsultationRequest } from "@/lib/consultations";
+import { isSameOriginRequest } from "@/lib/request-security";
 
 export const runtime = "nodejs";
 
 const submissions = new Map<string, { count: number; resetAt: number }>();
-
-function originIsAllowed(request: NextRequest) {
-  const origin = request.headers.get("origin");
-  return !origin || origin === request.nextUrl.origin;
-}
 
 function hasTooManySubmissions(request: NextRequest) {
   const address = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim()
@@ -26,7 +22,7 @@ function hasTooManySubmissions(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
-  if (!originIsAllowed(request)) {
+  if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: "Не удалось отправить заявку." }, { status: 403 });
   }
   if (!isAdminConfigured()) {

@@ -1,16 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminSessionValid } from "@/lib/admin-auth";
 import { consultationStatuses, deleteConsultationRequest, updateConsultationStatus } from "@/lib/consultations";
+import { isSameOriginRequest } from "@/lib/request-security";
 
 export const runtime = "nodejs";
 
-function originIsAllowed(request: NextRequest) {
-  const origin = request.headers.get("origin");
-  return !origin || origin === request.nextUrl.origin;
-}
-
 export async function PATCH(request: NextRequest, context: { params: Promise<{ id: string }> }) {
-  if (!originIsAllowed(request)) {
+  if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: "Не удалось обновить заявку." }, { status: 403 });
   }
   if (!isAdminSessionValid(request)) {
@@ -43,7 +39,7 @@ export async function PATCH(request: NextRequest, context: { params: Promise<{ i
 }
 
 export async function DELETE(request: NextRequest, context: { params: Promise<{ id: string }> }) {
-  if (!originIsAllowed(request)) {
+  if (!isSameOriginRequest(request)) {
     return NextResponse.json({ error: "Не удалось удалить заявку." }, { status: 403 });
   }
   if (!isAdminSessionValid(request)) {
