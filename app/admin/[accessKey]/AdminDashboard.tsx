@@ -96,6 +96,7 @@ export default function AdminDashboard() {
     try {
       const response = await fetch("/api/admin/session", {
         method: "POST",
+        credentials: "same-origin",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ login: formData.get("login"), password: formData.get("password") }),
       });
