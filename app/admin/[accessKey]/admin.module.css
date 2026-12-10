@@ -1,0 +1,116 @@
+.page { min-height: 100vh; color: #1d352e; background: #f4f3ec; }
+.header { height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(30px, calc((100% - 1180px) / 2)); background: #fbfaf6; border-bottom: 1px solid #e2e6df; }
+.brand { display: flex; align-items: center; gap: 11px; font-family: Manrope, Arial, sans-serif; font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
+.brand > span:last-child > span { display: block; margin-top: 4px; color: #859188; font-family: "DM Sans", Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.brandMark { width: 36px; height: 36px; display: grid; place-items: center; color: #f7f5ee; background: #294c40; border-radius: 50% 50% 42% 42%; font-family: Manrope, Arial, sans-serif; font-size: 20px; font-weight: 600; }
+.logout, .refresh { min-height: 40px; padding: 0 15px; color: #426052; background: transparent; border: 1px solid #cad5ca; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14px; font-weight: 700; }
+.logout:hover, .refresh:hover { background: #edf1e9; }
+.loading { padding: 80px 20px; color: #748178; text-align: center; }
+.loginCard { width: min(100% - 40px, 440px); margin: 95px auto; padding: 33px; background: #fbfaf6; border: 1px solid #e1e6dd; border-radius: 12px; box-shadow: 0 20px 55px rgba(29, 53, 46, .08); }
+.overline { margin: 0 0 10px; color: #788b7c; font-size: 11px; font-weight: 800; letter-spacing: .14em; }
+.loginCard h1, .heading h1 { margin: 0; font-family: Manrope, Arial, sans-serif; font-size: 32px; font-weight: 700; letter-spacing: -.05em; }
+.loginCard > p:not(.overline) { margin: 11px 0 0; color: #77837b; font-size: 15px; line-height: 1.6; }
+.loginIntro { margin-bottom: 19px !important; }
+.loginForm { display: flex; flex-direction: column; }
+.loginForm label { margin: 15px 0 7px; font-size: 14px; font-weight: 700; }
+.loginForm input { min-height: 47px; padding: 0 12px; color: #1d352e; background: white; border: 1px solid #d6ded5; border-radius: 6px; font: inherit; font-size: 16px; outline: none; }
+.loginForm input:focus { border-color: #77937f; box-shadow: 0 0 0 3px rgba(109, 149, 121, .15); }
+.loginForm button { min-height: 49px; display: flex; align-items: center; justify-content: space-between; margin-top: 22px; padding: 0 15px; color: white; background: #294c40; border: 0; border-radius: 6px; cursor: pointer; font: inherit; font-weight: 700; }
+.loginForm button:disabled { opacity: .65; cursor: wait; }
+.loginForm button span { color: #e7ad6c; font-size: 20px; }
+.dashboard { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 55px 0 70px; }
+.heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.heading h1 { font-size: clamp(38px, 5vw, 50px); }
+.subtitle { margin: 9px 0 0; color: #758178; font-size: 15px; line-height: 1.6; }
+.refresh span { padding-left: 7px; color: #a9703a; font-size: 18px; }
+.searchBox { width: min(100%, 520px); min-height: 46px; position: relative; display: flex; align-items: center; gap: 10px; margin-top: 28px; padding: 0 12px; color: #78877d; background: #fbfaf6; border: 1px solid #dde4dc; border-radius: 7px; }
+.searchBox svg { width: 18px; height: 18px; flex: 0 0 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.searchBox input { width: 100%; min-width: 0; padding: 0; color: #1d352e; background: transparent; border: 0; outline: 0; font: inherit; font-size: 15px; }
+.searchBox input::placeholder { color: #8d9990; }
+.searchBox:focus-within { border-color: #77937f; box-shadow: 0 0 0 3px rgba(109, 149, 121, .12); }
+.clearSearch { width: 28px; height: 28px; flex: 0 0 28px; display: grid; place-items: center; color: #718078; background: transparent; border: 0; border-radius: 50%; cursor: pointer; font-size: 22px; line-height: 1; }
+.clearSearch:hover { background: #edf1e9; }
+.visuallyHidden { width: 1px; height: 1px; position: absolute; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 17px 0 18px; padding-bottom: 17px; border-bottom: 1px solid #dfe4dc; }
+.filters button { min-height: 38px; display: inline-flex; align-items: center; gap: 9px; padding: 0 13px; color: #66756c; background: #fbfaf6; border: 1px solid #dde4dc; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; }
+.filters button span { min-width: 22px; padding: 2px 5px; color: #718078; background: #edf1e9; border-radius: 999px; text-align: center; font-size: 12px; }
+.filters .activeFilter { color: white; background: #294c40; border-color: #294c40; }
+.filters .activeFilter span { color: #294c40; background: white; }
+.error { margin: 15px 0; padding: 11px 13px; color: #8a4c32; background: #f8ebe1; border: 1px solid #eed5c3; border-radius: 6px; font-size: 14px; line-height: 1.5; }
+.emptyState { padding: 64px 20px; text-align: center; background: rgba(251, 250, 246, .65); border: 1px dashed #cbd6cb; border-radius: 10px; }
+.emptyState > span { width: 44px; height: 44px; display: grid; place-items: center; margin: 0 auto 14px; color: #53735d; background: #e7eee3; border-radius: 50%; font-size: 20px; }
+.emptyState h2 { margin: 0; font-family: Manrope, Arial, sans-serif; font-size: 21px; letter-spacing: -.03em; }
+.emptyState p { max-width: 450px; margin: 8px auto 0; color: #7a867e; font-size: 14px; line-height: 1.6; }
+.requestList { display: grid; gap: 12px; }
+.requestCard { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 20px 22px; background: #fbfaf6; border: 1px solid #e0e5dc; border-radius: 9px; box-shadow: 0 5px 18px rgba(29, 53, 46, .035); }
+.requestMain { min-width: 0; }
+.requestMeta { display: flex; align-items: center; gap: 7px; color: #66786d; font-size: 12px; font-weight: 700; }
+.requestMeta time { margin-left: 8px; color: #919b93; font-weight: 500; }
+.statusDot { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: #8c9a90; }
+.status_new { background: #d89a50; }
+.status_in_progress { background: #6688a3; }
+.status_contacted { background: #6e9a72; }
+.status_closed { background: #929a94; }
+.requestMain h2 { margin: 10px 0 3px; font-family: Manrope, Arial, sans-serif; font-size: 19px; font-weight: 700; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.contact { margin: 0; color: #687b6f; font-size: 15px; overflow-wrap: anywhere; }
+.contact a { text-decoration: underline; text-decoration-color: #b8c7b7; text-underline-offset: 3px; }
+.statusControl { width: 190px; flex: 0 0 190px; display: flex; flex-direction: column; gap: 6px; color: #7a867e; font-size: 12px; font-weight: 700; }
+.statusControl select { min-height: 40px; padding: 0 10px; color: #294c40; background: white; border: 1px solid #ced9ce; border-radius: 5px; font: inherit; font-size: 14px; font-weight: 700; outline: none; }
+.statusControl select:focus { border-color: #77937f; box-shadow: 0 0 0 3px rgba(109, 149, 121, .15); }
+.statusControl select:disabled { opacity: .6; }
+.requestActions { display: flex; align-items: flex-end; gap: 10px; }
+.statusControl { flex: 1 1 190px; min-width: 150px; }
+.deleteButton { min-height: 40px; flex: 0 0 auto; padding: 0 13px; color: #8c4a3e; background: #fbf1ed; border: 1px solid #ecd6cd; border-radius: 5px; cursor: pointer; font: inherit; font-size: 14px; font-weight: 700; transition: background .15s ease, border-color .15s ease; }
+.deleteButton:hover:not(:disabled) { background: #f7e4dc; border-color: #ddb7a8; }
+.deleteButton:disabled { opacity: .6; cursor: wait; }
+.privacyNote { margin: 19px 0 0; color: #87938a; font-size: 12px; line-height: 1.6; }
+
+:global(html[data-theme="dark"]) .page { color: #e7eee8; background: #141c17; }
+:global(html[data-theme="dark"]) .header,
+:global(html[data-theme="dark"]) .loginCard,
+:global(html[data-theme="dark"]) .requestCard { background: #1c2821; border-color: #35443a; }
+:global(html[data-theme="dark"]) .brand > span:last-child > span,
+:global(html[data-theme="dark"]) .loading,
+:global(html[data-theme="dark"]) .loginCard > p:not(.overline),
+:global(html[data-theme="dark"]) .subtitle,
+:global(html[data-theme="dark"]) .requestMeta,
+:global(html[data-theme="dark"]) .contact,
+:global(html[data-theme="dark"]) .statusControl,
+:global(html[data-theme="dark"]) .privacyNote { color: #aab8ad; }
+:global(html[data-theme="dark"]) .logout,
+:global(html[data-theme="dark"]) .refresh { color: #c0d8c5; border-color: #45594a; }
+:global(html[data-theme="dark"]) .logout:hover,
+:global(html[data-theme="dark"]) .refresh:hover { background: #29382e; }
+:global(html[data-theme="dark"]) .loginForm input,
+:global(html[data-theme="dark"]) .statusControl select,
+:global(html[data-theme="dark"]) .searchBox { color: #e7eee8; background: #141c17; border-color: #435247; }
+:global(html[data-theme="dark"]) .searchBox input { color: #e7eee8; }
+:global(html[data-theme="dark"]) .searchBox input::placeholder { color: #91a096; }
+:global(html[data-theme="dark"]) .clearSearch { color: #c1ccc3; }
+:global(html[data-theme="dark"]) .clearSearch:hover { background: #29382e; }
+:global(html[data-theme="dark"]) .loginForm button { background: #3d5d46; }
+:global(html[data-theme="dark"]) .filters { border-color: #35443a; }
+:global(html[data-theme="dark"]) .filters button { color: #b6c1b8; background: #1c2821; border-color: #3a4a3e; }
+:global(html[data-theme="dark"]) .filters button span { color: #c1ccc3; background: #29382e; }
+:global(html[data-theme="dark"]) .filters .activeFilter { color: #f5f7f3; background: #3d5d46; border-color: #3d5d46; }
+:global(html[data-theme="dark"]) .filters .activeFilter span { color: #233529; background: #d6e5d7; }
+:global(html[data-theme="dark"]) .emptyState { background: #1c2821; border-color: #45584a; }
+:global(html[data-theme="dark"]) .emptyState > span { color: #c2d6c6; background: #304337; }
+:global(html[data-theme="dark"]) .emptyState p,
+:global(html[data-theme="dark"]) .requestMeta time { color: #a4b0a7; }
+:global(html[data-theme="dark"]) .contact a { text-decoration-color: #718b76; }
+:global(html[data-theme="dark"]) .deleteButton { color: #f0c0af; background: #382922; border-color: #5e4034; }
+:global(html[data-theme="dark"]) .deleteButton:hover:not(:disabled) { background: #493126; border-color: #815744; }
+
+@media (max-width: 680px) {
+  .header { height: 68px; padding-inline: 19px; }
+  .dashboard { width: calc(100% - 38px); padding-top: 37px; }
+  .heading { align-items: flex-start; flex-direction: column; }
+  .filters { gap: 6px; margin-top: 23px; }
+  .filters button { min-height: 35px; padding-inline: 10px; font-size: 13px; }
+  .requestCard { align-items: stretch; flex-direction: column; gap: 16px; padding: 17px; }
+  .requestActions { width: 100%; }
+  .statusControl { width: auto; min-width: 0; flex: 1 1 auto; }
+  .loginCard { margin-top: 60px; padding: 25px 21px; }
+}
+
